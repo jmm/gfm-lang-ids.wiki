@@ -6,12 +6,13 @@ For example, this snippet uses the `js` ID to enable JavaScript syntax:
     console.log(x);
     ```
 
-Language IDs are case-insensitive and may be preceded with a `.`. If there is an ID `whatever`, then `.whatever`, `.WHATever`, and `whatEVER` are equivalent.
+Language IDs are case-insensitive and may be specified with or without a `.` prepended. If there is an ID `whatever`, then `.whatever`, `.WHATever`, and `whatEVER` are equivalent.
 
 # By Language
 
 <table>
 
+<thead>
 <tr>
 <th scope="col">
 Language
@@ -21,10 +22,12 @@ Language
 IDs
 </th>
 </tr>
+</thead>
 
+<tbody>
 <tr>
 
-<th>
+<th scope="row">
 ABAP
 </th>
 
@@ -36,7 +39,7 @@ abap &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ActionScript
 </th>
 
@@ -48,7 +51,7 @@ actionscript &bull; actionscript3 &bull; as &bull; as3 &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ada
 </th>
 
@@ -60,7 +63,7 @@ ada &bull; ada95ada2005 &bull; adb &bull; ads &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Agda
 </th>
 
@@ -72,7 +75,7 @@ agda &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AGS Script
 </th>
 
@@ -84,7 +87,7 @@ ags &bull; ags-script &bull; asc &bull; ash &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Alloy
 </th>
 
@@ -96,7 +99,7 @@ alloy &bull; als &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AMPL
 </th>
 
@@ -108,7 +111,7 @@ ampl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ant Build System
 </th>
 
@@ -120,7 +123,7 @@ ant-build-system &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ANTLR
 </th>
 
@@ -132,7 +135,7 @@ antlr &bull; g4 &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ApacheConf
 </th>
 
@@ -144,7 +147,7 @@ aconf &bull; apache &bull; apacheconf &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Apex
 </th>
 
@@ -156,7 +159,7 @@ apex &bull; cls &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 APL
 </th>
 
@@ -168,7 +171,7 @@ apl &bull; dyalog &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AppleScript
 </th>
 
@@ -180,7 +183,7 @@ applescript &bull; osascript &bull; scpt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Arc
 </th>
 
@@ -192,7 +195,7 @@ arc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Arduino
 </th>
 
@@ -204,7 +207,7 @@ arduino &bull; ino &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AsciiDoc
 </th>
 
@@ -216,7 +219,7 @@ adoc &bull; asc &bull; asciidoc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ASP
 </th>
 
@@ -228,7 +231,7 @@ asax &bull; ascx &bull; ashx &bull; asmx &bull; asp &bull; aspx &bull; aspx-vb &
 
 <tr>
 
-<th>
+<th scope="row">
 AspectJ
 </th>
 
@@ -240,7 +243,7 @@ aj &bull; aspectj &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Assembly
 </th>
 
@@ -252,7 +255,7 @@ a51 &bull; asm &bull; assembly &bull; nasm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ATS
 </th>
 
@@ -264,7 +267,7 @@ ats &bull; ats2 &bull; dats &bull; hats &bull; sats &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Augeas
 </th>
 
@@ -276,7 +279,7 @@ aug &bull; augeas &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AutoHotkey
 </th>
 
@@ -288,7 +291,7 @@ ahk &bull; ahkl &bull; autohotkey &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 AutoIt
 </th>
 
@@ -300,7 +303,7 @@ au3 &bull; autoit &bull; autoit3 &bull; autoitscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Awk
 </th>
 
@@ -312,7 +315,7 @@ auk &bull; awk &bull; gawk &bull; mawk &bull; nawk &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Batchfile
 </th>
 
@@ -324,7 +327,7 @@ bat &bull; batch &bull; batchfile &bull; cmd &bull; dosbatch &bull; winbatch &bu
 
 <tr>
 
-<th>
+<th scope="row">
 Befunge
 </th>
 
@@ -336,7 +339,7 @@ befunge &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Bison
 </th>
 
@@ -348,7 +351,7 @@ bison &bull; y &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 BitBake
 </th>
 
@@ -360,7 +363,7 @@ bb &bull; bitbake &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 BlitzBasic
 </th>
 
@@ -372,7 +375,7 @@ b3d &bull; bb &bull; blitz3d &bull; blitzbasic &bull; blitzplus &bull; bplus &bu
 
 <tr>
 
-<th>
+<th scope="row">
 BlitzMax
 </th>
 
@@ -384,7 +387,7 @@ blitzmax &bull; bmax &bull; bmx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Bluespec
 </th>
 
@@ -396,7 +399,7 @@ bluespec &bull; bsv &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Boo
 </th>
 
@@ -408,7 +411,7 @@ boo &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Brainfuck
 </th>
 
@@ -420,7 +423,7 @@ b &bull; bf &bull; brainfuck &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Brightscript
 </th>
 
@@ -432,7 +435,7 @@ brightscript &bull; brs &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Bro
 </th>
 
@@ -444,7 +447,7 @@ bro &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 C
 </th>
 
@@ -456,7 +459,7 @@ c &bull; cats &bull; h &bull; idc &bull; w &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 C#
 </th>
 
@@ -468,7 +471,7 @@ c# &bull; cs &bull; csharp &bull; cshtml &bull; csx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 C++
 </th>
 
@@ -480,7 +483,7 @@ c++ &bull; cc &bull; cp &bull; cpp &bull; cxx &bull; h &bull; h++ &bull; hh &bul
 
 <tr>
 
-<th>
+<th scope="row">
 C-ObjDump
 </th>
 
@@ -492,7 +495,7 @@ c-objdump &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 C2hs Haskell
 </th>
 
@@ -504,7 +507,7 @@ c2hs &bull; c2hs-haskell &bull; chs &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cap&#39;n Proto
 </th>
 
@@ -516,7 +519,7 @@ cap&#39;n-proto &bull; capnp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 CartoCSS
 </th>
 
@@ -528,7 +531,7 @@ carto &bull; cartocss &bull; mss &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ceylon
 </th>
 
@@ -540,7 +543,7 @@ ceylon &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Chapel
 </th>
 
@@ -552,7 +555,7 @@ chapel &bull; chpl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ChucK
 </th>
 
@@ -564,7 +567,7 @@ chuck &bull; ck &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cirru
 </th>
 
@@ -576,7 +579,7 @@ cirru &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Clean
 </th>
 
@@ -588,7 +591,7 @@ clean &bull; dcl &bull; icl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 CLIPS
 </th>
 
@@ -600,7 +603,7 @@ clips &bull; clp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Clojure
 </th>
 
@@ -612,7 +615,7 @@ boot &bull; cl2 &bull; clj &bull; cljc &bull; cljs &bull; cljs.hl &bull; cljscm 
 
 <tr>
 
-<th>
+<th scope="row">
 CMake
 </th>
 
@@ -624,7 +627,7 @@ cmake &bull; cmake.in &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 COBOL
 </th>
 
@@ -636,7 +639,7 @@ cbl &bull; ccp &bull; cob &bull; cobol &bull; cpy &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 CoffeeScript
 </th>
 
@@ -648,7 +651,7 @@ _coffee &bull; cjsx &bull; coffee &bull; coffee-script &bull; coffeescript &bull
 
 <tr>
 
-<th>
+<th scope="row">
 ColdFusion
 </th>
 
@@ -660,7 +663,7 @@ cfm &bull; cfml &bull; coldfusion &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ColdFusion CFC
 </th>
 
@@ -672,7 +675,7 @@ cfc &bull; coldfusion-cfc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Common Lisp
 </th>
 
@@ -684,7 +687,7 @@ asd &bull; cl &bull; common-lisp &bull; lisp &bull; lsp &bull; ny &bull; podsl &
 
 <tr>
 
-<th>
+<th scope="row">
 Component Pascal
 </th>
 
@@ -696,7 +699,7 @@ component-pascal &bull; cp &bull; cps &bull; delphi &bull; objectpascal &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cool
 </th>
 
@@ -708,7 +711,7 @@ cl &bull; cool &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Coq
 </th>
 
@@ -720,7 +723,7 @@ coq &bull; v &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cpp-ObjDump
 </th>
 
@@ -732,7 +735,7 @@ c++-objdumb &bull; c++-objdump &bull; c++objdump &bull; cpp-objdump &bull; cppob
 
 <tr>
 
-<th>
+<th scope="row">
 Creole
 </th>
 
@@ -744,7 +747,7 @@ creole &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Crystal
 </th>
 
@@ -756,7 +759,7 @@ cr &bull; crystal &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 CSS
 </th>
 
@@ -768,7 +771,7 @@ css &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cucumber
 </th>
 
@@ -780,7 +783,7 @@ cucumber &bull; feature &bull; gherkin &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cuda
 </th>
 
@@ -792,7 +795,7 @@ cu &bull; cuda &bull; cuh &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cycript
 </th>
 
@@ -804,7 +807,7 @@ cy &bull; cycript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Cython
 </th>
 
@@ -816,7 +819,7 @@ cython &bull; pxd &bull; pxi &bull; pyrex &bull; pyx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 D
 </th>
 
@@ -828,7 +831,7 @@ d &bull; di &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 D-ObjDump
 </th>
 
@@ -840,7 +843,7 @@ d-objdump &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Darcs Patch
 </th>
 
@@ -852,7 +855,7 @@ darcs-patch &bull; darcspatch &bull; dpatch &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Dart
 </th>
 
@@ -864,7 +867,7 @@ dart &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 desktop
 </th>
 
@@ -876,7 +879,7 @@ desktop &bull; desktop.in &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Diff
 </th>
 
@@ -888,7 +891,7 @@ diff &bull; patch &bull; udiff &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 DM
 </th>
 
@@ -900,7 +903,7 @@ byond &bull; dm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Dockerfile
 </th>
 
@@ -912,7 +915,7 @@ dockerfile &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Dogescript
 </th>
 
@@ -924,7 +927,7 @@ djs &bull; dogescript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 DTrace
 </th>
 
@@ -936,7 +939,7 @@ d &bull; dtrace &bull; dtrace-script &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Dylan
 </th>
 
@@ -948,7 +951,7 @@ dyl &bull; dylan &bull; intr &bull; lid &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 E
 </th>
 
@@ -960,7 +963,7 @@ e &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Eagle
 </th>
 
@@ -972,7 +975,7 @@ brd &bull; eagle &bull; sch &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 eC
 </th>
 
@@ -984,7 +987,7 @@ ec &bull; eh &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ecere Projects
 </th>
 
@@ -996,7 +999,7 @@ ecere-projects &bull; epj &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ECL
 </th>
 
@@ -1008,7 +1011,7 @@ ecl &bull; eclxml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 edn
 </th>
 
@@ -1020,7 +1023,7 @@ edn &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Eiffel
 </th>
 
@@ -1032,7 +1035,7 @@ e &bull; eiffel &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Elixir
 </th>
 
@@ -1044,7 +1047,7 @@ elixir &bull; ex &bull; exs &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Elm
 </th>
 
@@ -1056,7 +1059,7 @@ elm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Emacs Lisp
 </th>
 
@@ -1068,7 +1071,7 @@ el &bull; elisp &bull; emacs &bull; emacs-lisp &bull; emacs.desktop &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 EmberScript
 </th>
 
@@ -1080,7 +1083,7 @@ em &bull; emberscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Erlang
 </th>
 
@@ -1092,7 +1095,7 @@ erl &bull; erlang &bull; es &bull; escript &bull; hrl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 F#
 </th>
 
@@ -1104,7 +1107,7 @@ f# &bull; fs &bull; fsharp &bull; fsi &bull; fsx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Factor
 </th>
 
@@ -1116,7 +1119,7 @@ factor &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Fancy
 </th>
 
@@ -1128,7 +1131,7 @@ fancy &bull; fancypack &bull; fy &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Fantom
 </th>
 
@@ -1140,7 +1143,7 @@ fan &bull; fantom &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 fish
 </th>
 
@@ -1152,7 +1155,7 @@ fish &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 FLUX
 </th>
 
@@ -1164,7 +1167,7 @@ flux &bull; fx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Formatted
 </th>
 
@@ -1176,7 +1179,7 @@ for &bull; formatted &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Forth
 </th>
 
@@ -1188,7 +1191,7 @@ Forth
 
 <tr>
 
-<th>
+<th scope="row">
 FORTRAN
 </th>
 
@@ -1200,7 +1203,7 @@ f &bull; f03 &bull; f08 &bull; f77 &bull; f90 &bull; f95 &bull; for &bull; fortr
 
 <tr>
 
-<th>
+<th scope="row">
 Frege
 </th>
 
@@ -1212,7 +1215,7 @@ fr &bull; frege &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 G-code
 </th>
 
@@ -1224,7 +1227,7 @@ g &bull; g-code &bull; gco &bull; gcode &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Game Maker Language
 </th>
 
@@ -1236,7 +1239,7 @@ game-maker-language &bull; gml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 GAMS
 </th>
 
@@ -1248,7 +1251,7 @@ gams &bull; gms &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 GAP
 </th>
 
@@ -1260,7 +1263,7 @@ g &bull; gap &bull; gd &bull; gi &bull; tst &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 GAS
 </th>
 
@@ -1272,7 +1275,7 @@ gas &bull; s &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 GDScript
 </th>
 
@@ -1284,7 +1287,7 @@ gd &bull; gdscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Genshi
 </th>
 
@@ -1296,7 +1299,7 @@ genshi &bull; kid &bull; xml+genshi &bull; xml+kid &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gentoo Ebuild
 </th>
 
@@ -1308,7 +1311,7 @@ ebuild &bull; gentoo-ebuild &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gentoo Eclass
 </th>
 
@@ -1320,7 +1323,7 @@ eclass &bull; gentoo-eclass &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gettext Catalog
 </th>
 
@@ -1332,7 +1335,7 @@ gettext-catalog &bull; po &bull; pot &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 GLSL
 </th>
 
@@ -1344,7 +1347,7 @@ fp &bull; frag &bull; frg &bull; fs &bull; fshader &bull; geo &bull; geom &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Glyph
 </th>
 
@@ -1356,7 +1359,7 @@ glf &bull; glyph &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gnuplot
 </th>
 
@@ -1368,7 +1371,7 @@ gnu &bull; gnuplot &bull; gp &bull; plot &bull; plt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Go
 </th>
 
@@ -1380,7 +1383,7 @@ go &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Golo
 </th>
 
@@ -1392,7 +1395,7 @@ golo &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gosu
 </th>
 
@@ -1404,7 +1407,7 @@ gosu &bull; gs &bull; gst &bull; gsx &bull; vark &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Grace
 </th>
 
@@ -1416,7 +1419,7 @@ grace &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Gradle
 </th>
 
@@ -1428,7 +1431,7 @@ gradle &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Grammatical Framework
 </th>
 
@@ -1440,7 +1443,7 @@ gf &bull; grammatical-framework &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Graph Modeling Language
 </th>
 
@@ -1452,7 +1455,7 @@ gml &bull; graph-modeling-language &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Graphviz (DOT)
 </th>
 
@@ -1464,7 +1467,7 @@ dot &bull; graphviz-(dot) &bull; gv &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Groff
 </th>
 
@@ -1476,7 +1479,7 @@ Groff
 
 <tr>
 
-<th>
+<th scope="row">
 Groovy
 </th>
 
@@ -1488,7 +1491,7 @@ groovy &bull; grt &bull; gtpl &bull; gvy &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Groovy Server Pages
 </th>
 
@@ -1500,7 +1503,7 @@ groovy-server-pages &bull; gsp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Hack
 </th>
 
@@ -1512,7 +1515,7 @@ hack &bull; hh &bull; php &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Haml
 </th>
 
@@ -1524,7 +1527,7 @@ haml &bull; haml.deface &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Handlebars
 </th>
 
@@ -1536,7 +1539,7 @@ handlebars &bull; hbs &bull; htmlbars &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Harbour
 </th>
 
@@ -1548,7 +1551,7 @@ harbour &bull; hb &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Haskell
 </th>
 
@@ -1560,7 +1563,7 @@ haskell &bull; hs &bull; hsc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Haxe
 </th>
 
@@ -1572,7 +1575,7 @@ haxe &bull; hx &bull; hxsl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 HTML
 </th>
 
@@ -1584,7 +1587,7 @@ htm &bull; html &bull; html.hl &bull; st &bull; xht &bull; xhtml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 HTML+Django
 </th>
 
@@ -1596,7 +1599,7 @@ html+django &bull; html+django&#x2F;jinja &bull; html+jinja &bull; htmldjango &b
 
 <tr>
 
-<th>
+<th scope="row">
 HTML+ERB
 </th>
 
@@ -1608,7 +1611,7 @@ erb &bull; erb.deface &bull; html+erb &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 HTML+PHP
 </th>
 
@@ -1620,7 +1623,7 @@ html+php &bull; phtml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 HTTP
 </th>
 
@@ -1632,7 +1635,7 @@ http &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Hy
 </th>
 
@@ -1644,7 +1647,7 @@ hy &bull; hylang &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 IDL
 </th>
 
@@ -1656,7 +1659,7 @@ dlm &bull; idl &bull; pro &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Idris
 </th>
 
@@ -1668,7 +1671,7 @@ idr &bull; idris &bull; lidr &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 IGOR Pro
 </th>
 
@@ -1680,7 +1683,7 @@ igor &bull; igor-pro &bull; igorpro &bull; ipf &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Inform 7
 </th>
 
@@ -1692,7 +1695,7 @@ i7 &bull; i7x &bull; inform-7 &bull; inform7 &bull; ni &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 INI
 </th>
 
@@ -1704,7 +1707,7 @@ cfg &bull; dosini &bull; ini &bull; prefs &bull; pro &bull; properties &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Inno Setup
 </th>
 
@@ -1716,7 +1719,7 @@ inno-setup &bull; iss &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Io
 </th>
 
@@ -1728,7 +1731,7 @@ io &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ioke
 </th>
 
@@ -1740,7 +1743,7 @@ ik &bull; ioke &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 IRC log
 </th>
 
@@ -1752,7 +1755,7 @@ irc &bull; irc-log &bull; irclog &bull; weechatlog &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Isabelle
 </th>
 
@@ -1764,7 +1767,7 @@ isabelle &bull; thy &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 J
 </th>
 
@@ -1776,7 +1779,7 @@ ijs &bull; j &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Jade
 </th>
 
@@ -1788,7 +1791,7 @@ jade &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Jasmin
 </th>
 
@@ -1800,7 +1803,7 @@ j &bull; jasmin &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Java
 </th>
 
@@ -1812,7 +1815,7 @@ java &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Java Server Pages
 </th>
 
@@ -1824,7 +1827,7 @@ java-server-pages &bull; jsp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 JavaScript
 </th>
 
@@ -1836,7 +1839,7 @@ _js &bull; bones &bull; es6 &bull; frag &bull; gs &bull; jake &bull; javascript 
 
 <tr>
 
-<th>
+<th scope="row">
 JSON
 </th>
 
@@ -1848,7 +1851,7 @@ json &bull; lock &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 JSON5
 </th>
 
@@ -1860,7 +1863,7 @@ json5 &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 JSONiq
 </th>
 
@@ -1872,7 +1875,7 @@ jq &bull; jsoniq &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 JSONLD
 </th>
 
@@ -1884,7 +1887,7 @@ jsonld &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Julia
 </th>
 
@@ -1896,7 +1899,7 @@ jl &bull; julia &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Kit
 </th>
 
@@ -1908,7 +1911,7 @@ kit &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Kotlin
 </th>
 
@@ -1920,7 +1923,7 @@ kotlin &bull; kt &bull; ktm &bull; kts &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 KRL
 </th>
 
@@ -1932,7 +1935,7 @@ krl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LabVIEW
 </th>
 
@@ -1944,7 +1947,7 @@ labview &bull; lvproj &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Lasso
 </th>
 
@@ -1956,7 +1959,7 @@ las &bull; lasso &bull; lasso8 &bull; lasso9 &bull; lassoscript &bull; ldml &bul
 
 <tr>
 
-<th>
+<th scope="row">
 Latte
 </th>
 
@@ -1968,7 +1971,7 @@ latte &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Lean
 </th>
 
@@ -1980,7 +1983,7 @@ hlean &bull; lean &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Less
 </th>
 
@@ -1992,7 +1995,7 @@ less &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LFE
 </th>
 
@@ -2004,7 +2007,7 @@ lfe &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LilyPond
 </th>
 
@@ -2016,7 +2019,7 @@ ily &bull; lilypond &bull; ly &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Liquid
 </th>
 
@@ -2028,7 +2031,7 @@ liquid &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Literate Agda
 </th>
 
@@ -2040,7 +2043,7 @@ lagda &bull; literate-agda &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Literate CoffeeScript
 </th>
 
@@ -2052,7 +2055,7 @@ litcoffee &bull; literate-coffeescript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Literate Haskell
 </th>
 
@@ -2064,7 +2067,7 @@ lhaskell &bull; lhs &bull; literate-haskell &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LiveScript
 </th>
 
@@ -2076,7 +2079,7 @@ _ls &bull; live-script &bull; livescript &bull; ls &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LLVM
 </th>
 
@@ -2088,7 +2091,7 @@ ll &bull; llvm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Logos
 </th>
 
@@ -2100,7 +2103,7 @@ logos &bull; x &bull; xi &bull; xm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Logtalk
 </th>
 
@@ -2112,7 +2115,7 @@ lgt &bull; logtalk &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LOLCODE
 </th>
 
@@ -2124,7 +2127,7 @@ lol &bull; lolcode &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LookML
 </th>
 
@@ -2136,7 +2139,7 @@ lookml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LoomScript
 </th>
 
@@ -2148,7 +2151,7 @@ loomscript &bull; ls &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 LSL
 </th>
 
@@ -2160,7 +2163,7 @@ lsl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Lua
 </th>
 
@@ -2172,7 +2175,7 @@ fcgi &bull; lua &bull; nse &bull; pd_lua &bull; rbxs &bull; wlua &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 M
 </th>
 
@@ -2184,7 +2187,7 @@ m &bull; mumps &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Makefile
 </th>
 
@@ -2196,7 +2199,7 @@ bsdmake &bull; d &bull; mak &bull; make &bull; makefile &bull; mf &bull; mk &bul
 
 <tr>
 
-<th>
+<th scope="row">
 Mako
 </th>
 
@@ -2208,7 +2211,7 @@ mako &bull; mao &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Markdown
 </th>
 
@@ -2220,7 +2223,7 @@ markdown &bull; md &bull; mkd &bull; mkdn &bull; mkdown &bull; ron &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Mask
 </th>
 
@@ -2232,7 +2235,7 @@ mask &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Mathematica
 </th>
 
@@ -2244,7 +2247,7 @@ cdf &bull; m &bull; ma &bull; mathematica &bull; mma &bull; nb &bull; nbp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Matlab
 </th>
 
@@ -2256,7 +2259,7 @@ m &bull; matlab &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Maven POM
 </th>
 
@@ -2268,7 +2271,7 @@ maven-pom &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Max
 </th>
 
@@ -2280,7 +2283,7 @@ max &bull; max&#x2F;msp &bull; maxhelp &bull; maxmsp &bull; maxpat &bull; maxpro
 
 <tr>
 
-<th>
+<th scope="row">
 MediaWiki
 </th>
 
@@ -2292,7 +2295,7 @@ mediawiki &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Mercury
 </th>
 
@@ -2304,7 +2307,7 @@ m &bull; mercury &bull; moo &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 MiniD
 </th>
 
@@ -2316,7 +2319,7 @@ minid &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Mirah
 </th>
 
@@ -2328,7 +2331,7 @@ druby &bull; duby &bull; mir &bull; mirah &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Modelica
 </th>
 
@@ -2340,7 +2343,7 @@ mo &bull; modelica &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Monkey
 </th>
 
@@ -2352,7 +2355,7 @@ monkey &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Moocode
 </th>
 
@@ -2364,7 +2367,7 @@ moo &bull; moocode &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 MoonScript
 </th>
 
@@ -2376,7 +2379,7 @@ moon &bull; moonscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 MTML
 </th>
 
@@ -2388,7 +2391,7 @@ mtml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 MUF
 </th>
 
@@ -2400,7 +2403,7 @@ m &bull; muf &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 mupad
 </th>
 
@@ -2412,7 +2415,7 @@ mu &bull; mupad &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Myghty
 </th>
 
@@ -2424,7 +2427,7 @@ myghty &bull; myt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nemerle
 </th>
 
@@ -2436,7 +2439,7 @@ n &bull; nemerle &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 nesC
 </th>
 
@@ -2448,7 +2451,7 @@ nc &bull; nesc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NetLinx
 </th>
 
@@ -2460,7 +2463,7 @@ axi &bull; axs &bull; netlinx &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NetLinx+ERB
 </th>
 
@@ -2472,7 +2475,7 @@ axi.erb &bull; axs.erb &bull; netlinx+erb &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NetLogo
 </th>
 
@@ -2484,7 +2487,7 @@ netlogo &bull; nlogo &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NewLisp
 </th>
 
@@ -2496,7 +2499,7 @@ lisp &bull; lsp &bull; newlisp &bull; nl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nginx
 </th>
 
@@ -2508,7 +2511,7 @@ nginx &bull; nginxconf &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nimrod
 </th>
 
@@ -2520,7 +2523,7 @@ nim &bull; nimrod &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ninja
 </th>
 
@@ -2532,7 +2535,7 @@ ninja &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nit
 </th>
 
@@ -2544,7 +2547,7 @@ nit &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nix
 </th>
 
@@ -2556,7 +2559,7 @@ nix &bull; nixos &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NL
 </th>
 
@@ -2568,7 +2571,7 @@ nl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NSIS
 </th>
 
@@ -2580,7 +2583,7 @@ nsh &bull; nsi &bull; nsis &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Nu
 </th>
 
@@ -2592,7 +2595,7 @@ nu &bull; nush &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 NumPy
 </th>
 
@@ -2604,7 +2607,7 @@ numpy &bull; numpyw &bull; numsc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ObjDump
 </th>
 
@@ -2616,7 +2619,7 @@ objdump &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Objective-C
 </th>
 
@@ -2628,7 +2631,7 @@ h &bull; m &bull; obj-c &bull; objc &bull; objective-c &bull; objectivec &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Objective-C++
 </th>
 
@@ -2640,7 +2643,7 @@ mm &bull; obj-c++ &bull; objc++ &bull; objective-c++ &bull; objectivec++ &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Objective-J
 </th>
 
@@ -2652,7 +2655,7 @@ j &bull; obj-j &bull; objective-j &bull; objectivej &bull; objj &bull; sj &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 OCaml
 </th>
 
@@ -2664,7 +2667,7 @@ eliom &bull; eliomi &bull; ml &bull; ml4 &bull; mli &bull; mll &bull; mly &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Omgrofl
 </th>
 
@@ -2676,7 +2679,7 @@ omgrofl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 ooc
 </th>
 
@@ -2688,7 +2691,7 @@ ooc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Opa
 </th>
 
@@ -2700,7 +2703,7 @@ opa &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Opal
 </th>
 
@@ -2712,7 +2715,7 @@ opal &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 OpenCL
 </th>
 
@@ -2724,7 +2727,7 @@ cl &bull; opencl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 OpenEdge ABL
 </th>
 
@@ -2736,7 +2739,7 @@ abl &bull; cls &bull; openedge &bull; openedge-abl &bull; p &bull; progress &bul
 
 <tr>
 
-<th>
+<th scope="row">
 OpenSCAD
 </th>
 
@@ -2748,7 +2751,7 @@ openscad &bull; scad &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Org
 </th>
 
@@ -2760,7 +2763,7 @@ org &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ox
 </th>
 
@@ -2772,7 +2775,7 @@ ox &bull; oxh &bull; oxo &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Oxygene
 </th>
 
@@ -2784,7 +2787,7 @@ oxygene &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Oz
 </th>
 
@@ -2796,7 +2799,7 @@ oz &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Pan
 </th>
 
@@ -2808,7 +2811,7 @@ pan &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Papyrus
 </th>
 
@@ -2820,7 +2823,7 @@ papyrus &bull; psc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Parrot
 </th>
 
@@ -2832,7 +2835,7 @@ parrot &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Parrot Assembly
 </th>
 
@@ -2844,7 +2847,7 @@ parrot-assembly &bull; pasm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Parrot Internal Representation
 </th>
 
@@ -2856,7 +2859,7 @@ parrot-internal-representation &bull; pir &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Pascal
 </th>
 
@@ -2868,7 +2871,7 @@ dfm &bull; dpr &bull; lpr &bull; pas &bull; pascal &bull; pp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PAWN
 </th>
 
@@ -2880,7 +2883,7 @@ pawn &bull; pwn &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Perl
 </th>
 
@@ -2892,7 +2895,7 @@ cgi &bull; fcgi &bull; perl &bull; ph &bull; pl &bull; plx &bull; pm &bull; pod 
 
 <tr>
 
-<th>
+<th scope="row">
 Perl6
 </th>
 
@@ -2904,7 +2907,7 @@ Perl6
 
 <tr>
 
-<th>
+<th scope="row">
 PHP
 </th>
 
@@ -2916,7 +2919,7 @@ aw &bull; ctp &bull; fcgi &bull; inc &bull; php &bull; php3 &bull; php4 &bull; p
 
 <tr>
 
-<th>
+<th scope="row">
 PigLatin
 </th>
 
@@ -2928,7 +2931,7 @@ pig &bull; piglatin &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Pike
 </th>
 
@@ -2940,7 +2943,7 @@ pike &bull; pmod &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PLpgSQL
 </th>
 
@@ -2952,7 +2955,7 @@ plpgsql &bull; sql &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PLSQL
 </th>
 
@@ -2964,7 +2967,7 @@ pkb &bull; pks &bull; plb &bull; pls &bull; plsql &bull; sql &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Pod
 </th>
 
@@ -2976,7 +2979,7 @@ pod &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PogoScript
 </th>
 
@@ -2988,7 +2991,7 @@ pogo &bull; pogoscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PostScript
 </th>
 
@@ -3000,7 +3003,7 @@ eps &bull; postscr &bull; postscript &bull; ps &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PowerShell
 </th>
 
@@ -3012,7 +3015,7 @@ posh &bull; powershell &bull; ps1 &bull; psd1 &bull; psm1 &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Processing
 </th>
 
@@ -3024,7 +3027,7 @@ pde &bull; processing &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Prolog
 </th>
 
@@ -3036,7 +3039,7 @@ ecl &bull; pl &bull; pro &bull; prolog &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Propeller Spin
 </th>
 
@@ -3048,7 +3051,7 @@ propeller-spin &bull; spin &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Protocol Buffer
 </th>
 
@@ -3060,7 +3063,7 @@ proto &bull; protobuf &bull; protocol-buffer &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Public Key
 </th>
 
@@ -3072,7 +3075,7 @@ asc &bull; pub &bull; public-key &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Puppet
 </th>
 
@@ -3084,7 +3087,7 @@ pp &bull; puppet &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Pure Data
 </th>
 
@@ -3096,7 +3099,7 @@ pd &bull; pure-data &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PureBasic
 </th>
 
@@ -3108,7 +3111,7 @@ pb &bull; pbi &bull; purebasic &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 PureScript
 </th>
 
@@ -3120,7 +3123,7 @@ purescript &bull; purs &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Python
 </th>
 
@@ -3132,7 +3135,7 @@ cgi &bull; fcgi &bull; gyp &bull; lmi &bull; py &bull; pyde &bull; pyp &bull; py
 
 <tr>
 
-<th>
+<th scope="row">
 Python traceback
 </th>
 
@@ -3144,7 +3147,7 @@ pytb &bull; python-traceback &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 QMake
 </th>
 
@@ -3156,7 +3159,7 @@ pri &bull; pro &bull; qmake &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 QML
 </th>
 
@@ -3168,7 +3171,7 @@ qml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 R
 </th>
 
@@ -3180,7 +3183,7 @@ r &bull; rd &bull; rscript &bull; rsx &bull; splus &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Racket
 </th>
 
@@ -3192,7 +3195,7 @@ racket &bull; rkt &bull; rktd &bull; rktl &bull; scrbl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ragel in Ruby Host
 </th>
 
@@ -3204,7 +3207,7 @@ ragel-in-ruby-host &bull; ragel-rb &bull; ragel-ruby &bull; rl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 RAML
 </th>
 
@@ -3216,7 +3219,7 @@ raml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Raw token data
 </th>
 
@@ -3228,7 +3231,7 @@ raw &bull; raw-token-data &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 RDoc
 </th>
 
@@ -3240,7 +3243,7 @@ rdoc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 REALbasic
 </th>
 
@@ -3252,7 +3255,7 @@ rbbas &bull; rbfrm &bull; rbmnu &bull; rbres &bull; rbtbar &bull; rbuistate &bul
 
 <tr>
 
-<th>
+<th scope="row">
 Rebol
 </th>
 
@@ -3264,7 +3267,7 @@ r &bull; r2 &bull; r3 &bull; reb &bull; rebol &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Red
 </th>
 
@@ -3276,7 +3279,7 @@ red &bull; red&#x2F;system &bull; reds &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Redcode
 </th>
 
@@ -3288,7 +3291,7 @@ cw &bull; redcode &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 reStructuredText
 </th>
 
@@ -3300,7 +3303,7 @@ rest &bull; restructuredtext &bull; rst &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 RHTML
 </th>
 
@@ -3312,7 +3315,7 @@ html+ruby &bull; rhtml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 RMarkdown
 </th>
 
@@ -3324,7 +3327,7 @@ rmarkdown &bull; rmd &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 RobotFramework
 </th>
 
@@ -3336,7 +3339,7 @@ robot &bull; robotframework &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Rouge
 </th>
 
@@ -3348,7 +3351,7 @@ rg &bull; rouge &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Ruby
 </th>
 
@@ -3360,7 +3363,7 @@ builder &bull; fcgi &bull; gemspec &bull; god &bull; irbrc &bull; jbuilder &bull
 
 <tr>
 
-<th>
+<th scope="row">
 Rust
 </th>
 
@@ -3372,7 +3375,7 @@ rs &bull; rust &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Sage
 </th>
 
@@ -3384,7 +3387,7 @@ sage &bull; sagews &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SaltStack
 </th>
 
@@ -3396,7 +3399,7 @@ salt &bull; saltstack &bull; saltstate &bull; sls &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SAS
 </th>
 
@@ -3408,7 +3411,7 @@ sas &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Sass
 </th>
 
@@ -3420,7 +3423,7 @@ sass &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Scala
 </th>
 
@@ -3432,7 +3435,7 @@ sbt &bull; sc &bull; scala &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Scaml
 </th>
 
@@ -3444,7 +3447,7 @@ scaml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Scheme
 </th>
 
@@ -3456,7 +3459,7 @@ scheme &bull; scm &bull; sld &bull; sls &bull; sps &bull; ss &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Scilab
 </th>
 
@@ -3468,7 +3471,7 @@ sce &bull; sci &bull; scilab &bull; tst &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SCSS
 </th>
 
@@ -3480,7 +3483,7 @@ scss &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Self
 </th>
 
@@ -3492,7 +3495,7 @@ self &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Shell
 </th>
 
@@ -3504,7 +3507,7 @@ bash &bull; bats &bull; cgi &bull; command &bull; fcgi &bull; ksh &bull; sh &bul
 
 <tr>
 
-<th>
+<th scope="row">
 ShellSession
 </th>
 
@@ -3516,7 +3519,7 @@ console &bull; sh-session &bull; shellsession &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Shen
 </th>
 
@@ -3528,7 +3531,7 @@ shen &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Slash
 </th>
 
@@ -3540,7 +3543,7 @@ sl &bull; slash &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Slim
 </th>
 
@@ -3552,7 +3555,7 @@ slim &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Smalltalk
 </th>
 
@@ -3564,7 +3567,7 @@ cs &bull; smalltalk &bull; squeak &bull; st &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Smarty
 </th>
 
@@ -3576,7 +3579,7 @@ smarty &bull; tpl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SourcePawn
 </th>
 
@@ -3588,7 +3591,7 @@ sma &bull; sourcemod &bull; sourcepawn &bull; sp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SPARQL
 </th>
 
@@ -3600,7 +3603,7 @@ rq &bull; sparql &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SQF
 </th>
 
@@ -3612,7 +3615,7 @@ hqf &bull; sqf &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SQL
 </th>
 
@@ -3624,7 +3627,7 @@ cql &bull; ddl &bull; prc &bull; sql &bull; tab &bull; udf &bull; viw &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SQLPL
 </th>
 
@@ -3636,7 +3639,7 @@ db2 &bull; sql &bull; sqlpl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Squirrel
 </th>
 
@@ -3648,7 +3651,7 @@ nut &bull; squirrel &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Standard ML
 </th>
 
@@ -3660,7 +3663,7 @@ fun &bull; ml &bull; sig &bull; sml &bull; standard-ml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Stata
 </th>
 
@@ -3672,7 +3675,7 @@ ado &bull; do &bull; doh &bull; ihlp &bull; mata &bull; matah &bull; stata &bull
 
 <tr>
 
-<th>
+<th scope="row">
 STON
 </th>
 
@@ -3684,7 +3687,7 @@ ston &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Stylus
 </th>
 
@@ -3696,7 +3699,7 @@ styl &bull; stylus &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SuperCollider
 </th>
 
@@ -3708,7 +3711,7 @@ sc &bull; scd &bull; supercollider &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SVG
 </th>
 
@@ -3720,7 +3723,7 @@ svg &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Swift
 </th>
 
@@ -3732,7 +3735,7 @@ swift &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 SystemVerilog
 </th>
 
@@ -3744,7 +3747,7 @@ sv &bull; svh &bull; systemverilog &bull; vh &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Tcl
 </th>
 
@@ -3756,7 +3759,7 @@ adp &bull; tcl &bull; tm &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Tcsh
 </th>
 
@@ -3768,7 +3771,7 @@ csh &bull; tcsh &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Tea
 </th>
 
@@ -3780,7 +3783,7 @@ tea &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 TeX
 </th>
 
@@ -3792,7 +3795,7 @@ aux &bull; bbx &bull; bib &bull; cbx &bull; cls &bull; dtx &bull; ins &bull; lat
 
 <tr>
 
-<th>
+<th scope="row">
 Text
 </th>
 
@@ -3804,7 +3807,7 @@ fr &bull; text &bull; txt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Textile
 </th>
 
@@ -3816,7 +3819,7 @@ textile &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Thrift
 </th>
 
@@ -3828,7 +3831,7 @@ thrift &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 TOML
 </th>
 
@@ -3840,7 +3843,7 @@ toml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Turing
 </th>
 
@@ -3852,7 +3855,7 @@ t &bull; tu &bull; turing &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Turtle
 </th>
 
@@ -3864,7 +3867,7 @@ ttl &bull; turtle &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Twig
 </th>
 
@@ -3876,7 +3879,7 @@ twig &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 TXL
 </th>
 
@@ -3888,7 +3891,7 @@ txl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 TypeScript
 </th>
 
@@ -3900,7 +3903,7 @@ ts &bull; typescript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Unified Parallel C
 </th>
 
@@ -3912,7 +3915,7 @@ unified-parallel-c &bull; upc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 UnrealScript
 </th>
 
@@ -3924,7 +3927,7 @@ uc &bull; unrealscript &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Vala
 </th>
 
@@ -3936,7 +3939,7 @@ vala &bull; vapi &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 VCL
 </th>
 
@@ -3948,7 +3951,7 @@ vcl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Verilog
 </th>
 
@@ -3960,7 +3963,7 @@ v &bull; veo &bull; verilog &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 VHDL
 </th>
 
@@ -3972,7 +3975,7 @@ vhd &bull; vhdl &bull; vhf &bull; vhi &bull; vho &bull; vhs &bull; vht &bull; vh
 
 <tr>
 
-<th>
+<th scope="row">
 VimL
 </th>
 
@@ -3984,7 +3987,7 @@ nvim &bull; vim &bull; viml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Visual Basic
 </th>
 
@@ -3996,7 +3999,7 @@ bas &bull; cls &bull; frm &bull; frx &bull; vb &bull; vb.net &bull; vba &bull; v
 
 <tr>
 
-<th>
+<th scope="row">
 Volt
 </th>
 
@@ -4008,7 +4011,7 @@ volt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Web Ontology Language
 </th>
 
@@ -4020,7 +4023,7 @@ owl &bull; web-ontology-language &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 WebIDL
 </th>
 
@@ -4032,7 +4035,7 @@ webidl &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 wisp
 </th>
 
@@ -4044,7 +4047,7 @@ wisp &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 xBase
 </th>
 
@@ -4056,7 +4059,7 @@ prg &bull; xbase &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 XC
 </th>
 
@@ -4068,7 +4071,7 @@ xc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 XML
 </th>
 
@@ -4080,7 +4083,7 @@ ant &bull; axml &bull; ccxml &bull; clixml &bull; cproject &bull; csproj &bull; 
 
 <tr>
 
-<th>
+<th scope="row">
 Xojo
 </th>
 
@@ -4092,7 +4095,7 @@ xojo &bull; xojo_code &bull; xojo_menu &bull; xojo_report &bull; xojo_script &bu
 
 <tr>
 
-<th>
+<th scope="row">
 XProc
 </th>
 
@@ -4104,7 +4107,7 @@ xpl &bull; xproc &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 XQuery
 </th>
 
@@ -4116,7 +4119,7 @@ xq &bull; xql &bull; xqm &bull; xquery &bull; xqy &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 XS
 </th>
 
@@ -4128,7 +4131,7 @@ xs &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 XSLT
 </th>
 
@@ -4140,7 +4143,7 @@ xsl &bull; xslt &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Xtend
 </th>
 
@@ -4152,7 +4155,7 @@ xtend &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 YAML
 </th>
 
@@ -4164,7 +4167,7 @@ reek &bull; rviz &bull; yaml &bull; yml &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Zephir
 </th>
 
@@ -4176,7 +4179,7 @@ zep &bull; zephir &bull;
 
 <tr>
 
-<th>
+<th scope="row">
 Zimpl
 </th>
 
@@ -4185,6 +4188,8 @@ zimpl &bull; zmpl &bull; zpl &bull;
 </td>
 
 </tr>
+
+</tbody>
 
 </table>
 
