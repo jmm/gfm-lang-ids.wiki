@@ -3832,6 +3832,18 @@ thrift &bull;
 <tr>
 
 <th scope="row">
+TLA+
+</th>
+
+<td class="lang-id">
+tla
+</td>
+
+</tr>
+
+<tr>
+
+<th scope="row">
 TOML
 </th>
 
